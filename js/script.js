@@ -298,31 +298,6 @@ resetBtn.addEventListener('click', () => {
 addTaskBtn.addEventListener('click', addTaskToHistory);
 exportBtn.addEventListener('click', exportToExcel);
 
-// Keyboard shortcuts
-document.addEventListener('keydown', (e) => {
-    // Ikke bruk hotkeys hvis søkefeltet er i fokus
-    const active = document.activeElement;
-    if (active && (active.id === 'fdSearchInput')) return;
-    // Space for start/stop
-    if (e.code === 'Space') {
-        e.preventDefault();
-        if (startBtn.disabled) {
-            stopBtn.click();
-        } else {
-            startBtn.click();
-        }
-    }
-    // R for reset
-    if (e.code === 'KeyR') {
-        e.preventDefault();
-        resetBtn.click();
-    }
-    // A for add task
-    if (e.code === 'KeyA' && !addTaskBtn.disabled) {
-        e.preventDefault();
-        addTaskBtn.click();
-    }
-});
 
 // Initialize
 document.addEventListener('DOMContentLoaded', () => {
