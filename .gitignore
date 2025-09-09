@@ -1,0 +1,8 @@
+# Audio files (too large for regular git)
+*.mp3
+
+# macOS
+.DS_Store
+
+# Windows
+desktop.ini
